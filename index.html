@@ -1,0 +1,291 @@
+dr-tariq-aziz-site
+│
+├── index.html
+├── about.html
+├── research.html
+├── students.html
+├── books.html
+├── ini.html
+├── cv.html
+├── contact.html
+│
+├── css
+│   └── style.css
+│
+├── js
+│   └── script.js
+│
+└── imagesbody{
+font-family: "Segoe UI",sans-serif;
+margin:0;
+background:#f5f7fb;
+color:#333;
+}
+
+header{
+background:#0d2b45;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+font-weight:500;
+}
+
+.hero{
+position:relative;
+height:520px;
+}
+
+.hero img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.hero-text{
+position:absolute;
+bottom:50px;
+left:50px;
+background:rgba(0,0,0,0.6);
+color:white;
+padding:30px;
+border-radius:10px;
+}
+
+.container{
+padding:50px 10%;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 6px 12px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+button{
+background:#0d6efd;
+border:none;
+padding:10px 18px;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+padding:12px;
+border-bottom:1px solid #ddd;
+}
+
+footer{
+background:#0d2b45;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+    └── cover.jpgfunction toggle(id){
+
+let x = document.getElementById(id)
+
+if(x.style.display==="none"){
+x.style.display="block"
+}
+else{
+x.style.display="none"
+}
+
+}
+
+function searchStudents(){
+
+let input=document.getElementById("search").value.toLowerCase()
+let rows=document.querySelectorAll("#studentsTable tr")
+
+rows.forEach(row=>{
+if(row.innerText.toLowerCase().includes(input))
+row.style.display=""
+else
+row.style.display="none"
+})
+
+}<!DOCTYPE html>
+<html>
+
+<head>
+<title>Dr Tariq Aziz | UAF</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<h2>Dr Tariq Aziz</h2>
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="research.html">Research</a>
+<a href="students.html">Students</a>
+<a href="books.html">Books</a>
+<a href="ini.html">INI</a>
+<a href="cv.html">CV</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<img src="images/cover.jpg">
+
+<div class="hero-text">
+
+<h1>Dr Tariq Aziz</h1>
+
+<p>
+Associate Professor  
+University of Agriculture Faisalabad
+</p>
+
+<p>
+Research Focus: Plant Nutrition • Nitrogen Management • Sustainable Agriculture
+</p>
+
+</div>
+
+</section>
+
+
+<section class="container">
+
+<h2>Research Areas</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Plant Nutrition</h3>
+<p>Understanding nutrient uptake and crop productivity.</p>
+</div>
+
+<div class="card">
+<h3>Nitrogen Use Efficiency</h3>
+<p>Improving nitrogen management for sustainable farming.</p>
+</div>
+
+<div class="card">
+<h3>Soil Fertility</h3>
+<p>Enhancing soil nutrient balance for crop growth.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+© Dr Tariq Aziz | University of Agriculture Faisalabad
+
+</footer>
+
+</body>
+</html><h2>Publications</h2>
+
+<button onclick="toggle('pubs')">
+Show / Hide Publications
+</button>
+
+<div id="pubs">
+
+<ul>
+
+<li>Research on Nitrogen Dynamics in Crops</li>
+
+<li>Plant Nutrient Interactions in Agricultural Systems</li>
+
+<li>Sustainable Fertilizer Use in Pakistan</li>
+
+</ul>
+<h1>Books</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Nitrogen Assessment</h3>
+
+<p>Edited by Dr Tariq Aziz</p>
+
+<a href="https://www.barnesandnoble.com/w/nitrogen-assessment-tariq-aziz/1137884200">
+
+<button>View Book</button>
+
+</a>
+
+</div>
+
+</div><h1>International Nitrogen Initiative</h1>
+
+<p>
+
+Dr Tariq Aziz collaborates with the International Nitrogen Initiative
+on global nitrogen sustainability and nutrient management research.
+
+</p>
+
+<a href="https://www.initrogen.org/">
+
+<button>Visit INI Website</button>
+
+</a>
+</div><ul>
+
+<li>
+<a href="https://www.linkedin.com/in/tariq-aziz-44b95024/">LinkedIn</a>
+</li>
+
+<li>
+<a href="https://orcid.org/0000-0002-4300-3813">ORCID</a>
+</li>
+
+<li>
+<a href="https://web.uaf.edu.pk/FacultyProfile/Profile/516">UAF Profile</a>
+</li>
+
+<li>
+<a href="https://www.initrogen.org/">International Nitrogen Initiative</a>
+</li>
+
+<li>
+<a href="https://www.facebook.com/share/18Lxw7ztXU/">Facebook</a>
+</li>
+
+</ul>
